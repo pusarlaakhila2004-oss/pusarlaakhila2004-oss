@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Akhila Pusarla</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 
-- 🔭 I’m currently working on **Quiz Application**
+- 🔭 I’m currently working on **Software Development Projects**
 
-- 🌱 I’m currently learning **Python,java**
+- 🌱 I’m currently learning **Python,SQLand Web Technologies**
 
-- 👯 I’m looking to collaborate on **Ecommerce**
+- 👯 I’m looking to collaborate on **Software and IT Projects**
 
-- 🤝 I’m looking for help with **Bank Application**
+- 🤝 I’m looking for help with ** IT and Software Projects**
 
 - 👨‍💻 All of my projects are available at [replit.com](replit.com)
 

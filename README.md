@@ -11,7 +11,7 @@
 
 - 👨‍💻 All of my projects are available at [replit.com](replit.com)
 
-- 💬 Ask me about **html,css,javascript**
+- 💬 Ask me about **html,css,SQL,Python**
 
 - 📫 How to reach me **pusarlaakhila2004@gmail.com**
 
